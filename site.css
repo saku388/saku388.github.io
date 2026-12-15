@@ -532,3 +532,10 @@ html:lang(ja) h1.name {
     letter-spacing: 0.16em;
     line-height: 1.5;
 }
+/* ブラックホールの動画 */
+
+video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
