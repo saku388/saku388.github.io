@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<meta charset=utf-8>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Hole Astrophysics</title>
+<link rel="stylesheet" href="site.css">
+
+<body>
+    <header><a href="#home" aria-label="Home"><svg viewBox="0 0 50 50" fill="none" stroke="currentColor"
+                stroke-width="1.5">
+                <circle cx="25" cy="25" r="15" />
+                <ellipse cx="25" cy="25" rx="26" ry="6" transform="rotate(-34 25 25)" />
+            </svg></a>
+        <nav>
+            <a href="#home" data-j="ホーム">Home</a>
+            <a href="#about" data-j="自己紹介">About</a>
+            <a href="#research" data-j="研究">Research</a>
+            <a href="#activities" data-j="研究活動">Activities</a>
+            <a href="#photos" data-j="写真">Photography</a>
+            <button id="lang">EN / 日本語</button>
+        </nav>
+    </header>
+    <main id="home"><img src="0.png" alt="Black hole simulation">
+        <article><small>Black hole astrophysics</small>
+            <h1 class="name"></h1>
+            <p data-j="筑波大学 宇宙理論研究室 大学院生">
+            <!-- 数値シミュレーションを用いて、<br>M87の超大質量ブラックホール周辺のフォトンリングの構造と放射特性を研究しています。-->
+
+                Master Student, Theoritical Astrophysics Group, University of Tsukuba
+            <!-- I study the structure and emission properties of photon rings <br>
+                around the supermassive black hole in M87 using numerical simulations. -->
+            </p>
+            <div id="contact"></div>
+        </article><a href="#about" class="down"><span>↓</span>Scroll to explore</a>
+        <aside>M87* &nbsp; / &nbsp; Simulation</aside>
+    </main>
+    <section id="about" class="row"><img class="portrait" src="1.jpg" alt="Sample portrait">
+        <article><small>01 &nbsp; / &nbsp; About</small>
+            <h2 data-j="自己紹介">About me</h2>
+            <p
+                data-j="筑波大学の大学院で、巨大ブラックホール M87* の周囲から届く電波を研究しています。同じブラックホールを見ているのに、観測する電波の周波数を変えると、なぜ光のリングの大きさが変わるのか。数値シミュレーションを使って、この問いに取り組んでいます。">
+                I study radio emission from the plasma around M87* at the University of Tsukuba. My work begins with a
+                question. Why does the bright ring around the same black hole look larger at one radio frequency than at
+                another?</p>
+            <!-- <p data-j="研究を離れると、美術館を巡ったり、旅先で風景や建築を撮影したりしています。">Away from my desk, I enjoy visiting museums and 
+                photographing landscapes and architecture.</p> -->
+        </article>
+    </section>
+    <section id="research"><small>02 &nbsp; / &nbsp; Research</small>
+        <h2 data-j="M87ブラックホールシャドウのリング径の<br>周波数依存性の起源">Origin of the Frequency Dependence of the Ring Diameter of the M87 Black Hole Shadow</h2>
+        <div class="grid">
+            <article><small>86 GHz &nbsp; / &nbsp; 230 GHz</small>
+                <h3 data-j="リングの大きさを決めるもの">What sets the ring size?</h3>
+                <p
+                    data-j="86 GHz で観測されたリングは、230 GHz で見えるリングよりも大きく見えます。どの場所から電波が届き、途中でどれだけ吸収されるのかを計算し、周波数による見え方の違いを調べています。">
+                    The ring seen at 86 GHz appears larger than the one at 230 GHz. I calculate where the radio waves
+                    originate and how much radiation is absorbed on its way to us, then compare the resulting images at
+                    both frequencies.</p>
+            </article>
+            <article><small>GRMHD &nbsp; / &nbsp; GRRT</small>
+                <h3 data-j="プラズマの流れから画像へ">From plasma to pixels</h3>
+                <p
+                    data-j="一般相対論的磁気流体シミュレーションで得たプラズマの分布をもとに、輻射輸送コード RAIKOU で放射画像を作ります。熱的電子に高エネルギーの非熱的電子を加えると、リングの大きさがどう変わるかを比較しています。">
+                    I use RAIKOU to trace light through plasma from general relativistic magnetohydrodynamic
+                    simulations. By adding a population of high-energy nonthermal electrons, I can test how they change
+                    the brightness outside the ring.</p>
+            </article>
+        </div>
+    </section>
+    <section id="activities">
+
+        <small>03 &nbsp; / &nbsp; Academic Activities</small>
+
+        <h2 data-j="研究活動">Academic Activities</h2>
+
+        <div id="meetings">
+            <h3 data-j="研究会・学会">Meetings</h3>
+            <div class="list"></div>
+        </div>
+
+        <div id="papers">
+            <h3 data-j="論文">Publications</h3>
+            <div class="list"></div>
+        </div>
+    </section>
+    <section id="photos">
+
+        <small>04 &nbsp; / &nbsp; Beyond research</small>
+        <h2 data-j="写真">Photography</h2>
+
+        <div class="grid">
+
+            <figure>
+                <button>
+                    <img src="photos/02.jpg"
+                        alt="国立日立海浜公園"
+                        loading="lazy">
+                </button>
+                <figcaption>Ibaraki, Japan &nbsp; / &nbsp; 2026.05</figcaption>
+            </figure>
+
+
+            <figure>
+                <button>
+                    <img src="photos/04.jpg"
+                        loading="lazy">
+                </button>
+                <figcaption>Taj Mahal, India &nbsp; / &nbsp; 2024.03</figcaption>
+            </figure>
+
+            <figure>
+                <button>
+                    <img src="photos/03.jpg"
+                        loading="lazy">
+                </button>
+                <figcaption>Istanbul, Turkey &nbsp; / &nbsp; 2024.09</figcaption>
+            </figure>
+
+            <figure>
+                <button>
+                    <img src="photos/05.jpg"
+                        loading="lazy">
+                </button>
+                <figcaption>Burgazada, Turkey &nbsp; / &nbsp; 2024.09</figcaption>
+            </figure>
+
+            <figure>
+                <button>
+                    <img src="photos/06.jpg"
+                        loading="lazy">
+                </button>
+                <figcaption>Burgazada, Turkey &nbsp; / &nbsp; 2024.09</figcaption>
+            </figure>
+
+            <figure>
+                <button>
+                    <img src="photos/07.jpg"
+                        loading="lazy">
+                </button>
+                <figcaption>Istanbul, Turkey &nbsp; / &nbsp; 2024.09</figcaption>
+            </figure>
+
+        </div>
+        <div class="more-container">
+            <button id="view-more" hidden>
+                View more ↓
+            </button>
+    </div>
+
+    </section>
+        <footer>
+        <span class="name"></span>
+        <a href="#home">Top ↑</a>
+    </footer>
+    <script src="profile.js"></script>
+    <script src="site.js"></script>
+    <dialog><button aria-label="Close">×</button><img alt=""></dialog>
+    <script>const d = document.querySelector('dialog'); document.querySelectorAll('figure button').forEach(b => b.onclick = () => { d.querySelector('img').src = b.querySelector('img').src; d.showModal() }); d.onclick = () => d.close()
+    </script>
+
+</html>
