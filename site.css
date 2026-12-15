@@ -661,3 +661,19 @@ html:lang(ja) h1.name {
         font-size: 21px;
     }
 }
+/* Meeting name link */
+
+.list a.meeting-link {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    border: none;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: opacity 0.2s ease;
+}
+
+.list a.meeting-link:hover {
+    opacity: 0.6;
+}

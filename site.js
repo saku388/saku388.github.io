@@ -52,21 +52,73 @@ function render() {
                 item.date + (meetings ? '   /   ' + tr(item.role) : '')
             );
 
-            add(row, 'h3', item.title || item.event);
+    const validUrl = item.url && /^https?:/.test(item.url);
 
-            add(row, 'p',
-                (meetings
-                    ? [item.title && item.event, item.venue]
-                    : [item.authors, item.journal]
-                ).filter(Boolean).map(tr).join(' · ')
-            );
+    const heading = add(row, 'h3', item.title || item.event);
 
-            if (item.url && /^https?:/.test(item.url)) {
-                add(row, 'a',
-                    ['Meeting website ↗', '研究会サイト ↗'],
+    if (meetings) {
+
+        const info = add(row, 'p', '');
+
+        // 発表タイトルがある場合
+        if (item.title && item.event) {
+
+            if (validUrl) {
+                const link = add(
+                    info, 'a',
+                    tr(item.event) + ' ↗',
                     item.url
                 );
+
+                link.className = 'meeting-link';
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+
+            } else {
+                add(info, 'span', item.event);
             }
+
+            if (item.venue) {
+                info.append(' · ' + tr(item.venue));
+            }
+
+        } else {
+
+            // 発表タイトルがない場合は見出しをリンクにする
+            if (!item.title && item.event && validUrl) {
+
+                heading.replaceChildren();
+
+                const link = add(
+                    heading, 'a',
+                    tr(item.event) + ' ↗',
+                    item.url
+                );
+
+                link.className = 'meeting-link';
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+            }
+
+            if (item.venue) {
+                info.textContent = tr(item.venue);
+            }
+        }
+
+        if (!info.textContent) {
+            info.remove();
+        }
+
+    } else {
+
+        add(row, 'p',
+            [item.authors, item.journal]
+                .filter(Boolean)
+                .map(tr)
+                .join(' · ')
+        );
+
+    }
 
             if (item.pdf) {
                 const pdfLink = add(row, 'a',
