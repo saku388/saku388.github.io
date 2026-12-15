@@ -561,7 +561,6 @@ html:lang(ja) h1.name {
         transform: none;
         margin: 20px auto 0;
         display: block;
-        pointer-events: none;
 
         mask-image: radial-gradient(
             circle closest-side,
