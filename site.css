@@ -532,3 +532,17 @@ html:lang(ja) h1.name {
     letter-spacing: 0.16em;
     line-height: 1.5;
 }
+main video {
+    position: absolute;
+    width: 60vw;
+    height: auto;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    z-index: 1;
+    mask-image: none;
+    -webkit-mask-image: none;
+}
