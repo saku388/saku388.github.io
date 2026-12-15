@@ -806,3 +806,39 @@ html:lang(ja) h1.name {
         font-size: 14px;
     }
 }
+/* Hobbies */
+
+.hobby-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 14px;
+    color: #93623e;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: opacity 0.2s ease;
+}
+
+.hobby-link:hover {
+    opacity: 0.6;
+}
+
+
+/* Photography introduction */
+
+.photo-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #535350;
+    margin: 16px 0 32px;
+}
+
+
+/* Smooth scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+#photos {
+    scroll-margin-top: 100px;
+}
