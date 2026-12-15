@@ -532,3 +532,59 @@ html:lang(ja) h1.name {
     letter-spacing: 0.16em;
     line-height: 1.5;
 }
+/* スマホ版トップページ */
+
+@media (max-width: 760px) {
+
+    main {
+        height: auto;
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 140px 8% 90px;
+    }
+
+    main article {
+        position: relative;
+        z-index: 1;
+        order: 0;
+    }
+
+    main video {
+        position: relative;
+        order: 1;
+        width: 100%;
+        height: auto;
+        right: auto;
+        top: auto;
+        transform: none;
+        margin: 20px auto 0;
+        display: block;
+        pointer-events: none;
+
+        mask-image: radial-gradient(
+            circle closest-side,
+            black 60%,
+            transparent 100%
+        );
+
+        -webkit-mask-image: radial-gradient(
+            circle closest-side,
+            black 60%,
+            transparent 100%
+        );
+    }
+
+    main h1 {
+        font-size: 13vw;
+    }
+
+    main .down {
+        bottom: 25px;
+    }
+
+    main aside {
+        bottom: 25px;
+    }
+}
