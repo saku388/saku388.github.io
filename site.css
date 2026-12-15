@@ -69,7 +69,7 @@ main {
     padding: 0 8%
 }
 
-main img {
+main video {
     position: absolute;
     width: 68vw;
     right: -4%;
@@ -257,7 +257,7 @@ dialog button {
         height: max(745px, 100svh)
     }
 
-    main img {
+    main video {
         width: min(118vw, 60vh);
         right: 50%;
         transform: translate(50%, -50%);
@@ -412,7 +412,7 @@ section {
         height: max(800px, 100svh)
     }
 
-    main img {
+    main video {
         top: 69%;
         width: min(112vw, 49svh)
     }
@@ -531,11 +531,4 @@ html:lang(ja) h1.name {
     font-size: clamp(36px, 5vw, 84px);
     letter-spacing: 0.16em;
     line-height: 1.5;
-}
-/* ブラックホールの動画 */
-
-video {
-    width: 100%;
-    height: auto;
-    display: block;
 }
