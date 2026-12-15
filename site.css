@@ -587,3 +587,77 @@ html:lang(ja) h1.name {
         bottom: 25px;
     }
 }
+/* Academic Activities - Year Accordion */
+
+.year-group {
+    border-bottom: 1px solid #ccc;
+}
+
+.year-group summary {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+    cursor: pointer;
+    list-style: none;
+    transition: opacity 0.2s ease;
+}
+
+.year-group summary::-webkit-details-marker {
+    display: none;
+}
+
+.year-group summary:hover {
+    opacity: 0.65;
+}
+
+.year-label {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.year-count {
+    font-size: 12px;
+    color: #777;
+    letter-spacing: 0.05em;
+}
+
+.year-group summary::after {
+    content: "+";
+    margin-left: auto;
+    font-size: 25px;
+    font-weight: 300;
+}
+
+.year-group[open] summary::after {
+    content: "−";
+}
+
+.year-content {
+    padding: 0 0 15px 24px;
+}
+
+.year-content article:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 760px) {
+
+    .year-label {
+        font-size: 26px;
+    }
+
+    .year-group summary {
+        padding: 20px 0;
+        gap: 16px;
+    }
+
+    .year-content {
+        padding-left: 10px;
+    }
+
+    .year-content h3 {
+        font-size: 21px;
+    }
+}
